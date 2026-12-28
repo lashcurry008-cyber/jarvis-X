@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis X",
+  "description": "Voice-controlled personal AI assistant for Android phones and tablets powered by Gemini with Hindi, English, and Hinglish support, app launching, device actions, notes, reminders, and personal memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

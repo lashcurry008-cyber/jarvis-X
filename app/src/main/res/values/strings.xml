@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Jarvis X</string>
+    <string name="wake_word_channel_name">Jarvis X Wake Word</string>
+    <string name="wake_word_channel_desc">Shows when optional hands-free Hey Jarvis listening is active.</string>
+    <string name="wake_word_notification_title">Jarvis X listening active</string>
+    <string name="wake_word_notification_text">Listening for \"Hey Jarvis\". Tap to open or stop from System settings.</string>
+    <string name="wake_word_action_stop">Stop</string>
+    <string name="cd_arc_reactor_orb">Jarvis X assistant voice orb. Tap to start or stop listening.</string>
+    <string name="cd_mic_button">Activate microphone for voice command</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_analyze_screen">Pick screenshot or image to analyze with Gemini</string>
+    <string name="cd_toggle_theme">Toggle dark or light appearance</string>
+    <string name="cd_toggle_coding">Toggle coding and development mode</string>
+    <string name="error_mic_permission">Microphone permission is required for voice commands. Please grant it or type your command.</string>
+    <string name="error_speech_unavailable">Speech recognition is not available on this device. Install Google Speech Services or use text input.</string>
+    <string name="hint_command_input">Ask Jarvis X (English, Hindi, Hinglish)…</string>
+</resources>
